@@ -1,0 +1,12 @@
+﻿{
+  "name": "dlcrhb",
+  "version": "1.0.0",
+  "description": "De Las Casas Realty - Home Buyer Landing Page",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
